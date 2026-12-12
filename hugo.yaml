@@ -79,7 +79,7 @@ params:
         url: about
   socialIcons:
     - name: github
-      url: "https://github.com/"
+      url: "https://github.com/macc-freedom"
     - name: rss
       url: "index.xml"
   # 评论：默认关闭。想开评论，注册 giscus 后把下面取消注释并填仓库
