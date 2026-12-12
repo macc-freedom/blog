@@ -1,0 +1,87 @@
+# Hugo 博客配置 — PaperMod 主题
+# 部署前只改 baseURL 这一行：
+#  GitHub Pages: https://<你的GitHub用户名>.github.io/<仓库名>/
+#  自定义域名 / VPS: https://<你的域名>/
+baseURL: "https://macc-freedom.github.io/blog/"
+title: "Run 的技术笔记"
+defaultContentLanguage: zh-cn
+languages:
+  zh-cn:
+    languageName: 中文
+    locale: zh-cn
+    weight: 1
+theme: PaperMod
+pagination:
+  pagerSize: 10
+summaryLength: 100
+enableRobotsTXT: true
+
+# 构建时忽略未发布的草稿，本地预览用 hugo server -D
+buildDrafts: false
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+  highlight:
+    style: github-dark
+    noClasses: false
+
+menu:
+  main:
+    - identifier: posts
+      name: 文章
+      url: /posts/
+      weight: 10
+    - identifier: archives
+      name: 归档
+      url: /archives/
+      weight: 20
+    - identifier: tags
+      name: 标签
+      url: /tags/
+      weight: 30
+    - identifier: about
+      name: 关于
+      url: /about/
+      weight: 40
+    - identifier: search
+      name: 搜索
+      url: /search/
+      weight: 50
+
+params:
+  env: production
+  description: "Run 的技术笔记：IT 运维、家庭网络、本地 AI 与英语学习。"
+  author: Run
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowShareButtons: true
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowWordCount: true
+  ShowRssButtonInSectionTermList: true
+  UseHugoToc: true
+  disableThemeToggle: false
+  DateFormat: "2006-01-02"
+  # 首页 Profile 模式：把下面三行改成你自己的介绍即可
+  profileMode:
+    enabled: true
+    title: "Run 的技术笔记"
+    subtitle: "IT 运维 · 家庭网络 · 本地 AI · 英语学习"
+    imageUrl: ""
+    imageTitle: Run
+    buttons:
+      - name: 文章
+        url: posts
+      - name: 关于我
+        url: about
+  socialIcons:
+    - name: github
+      url: "https://github.com/"
+    - name: rss
+      url: "index.xml"
+  # 评论：默认关闭。想开评论，注册 giscus 后把下面取消注释并填仓库
+  # comments: true
+  # giscus 配置见 layouts/partials/comments.html（已预留，未启用不影响构建）
