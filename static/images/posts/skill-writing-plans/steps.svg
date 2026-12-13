@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="710" viewBox="0 0 920 710">
+  <rect width="920" height="710" fill="#ffffff"/>
+  <rect width="920" height="64" fill="#7E22CE"/>
+  <text x="36" y="41" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="24" font-weight="700" fill="#ffffff">使用流程 · Writing Plans 实施计划编写技能</text>
+  <circle cx="56" cy="122" r="24" fill="#7E22CE"/><text x="56" y="129" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">1</text><text x="100" y="116" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#111827">先做范围检查</text>
+<text x="100" y="146" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15" fill="#4b5563">多子系统先拆成多个计划，各自可独立交付</text>
+  <line x1="56" y1="152" x2="56" y2="188" stroke="#9ca3af" stroke-width="2"/><polygon points="56,198 48,188 64,188" fill="#9ca3af"/>
+  <circle cx="56" cy="222" r="24" fill="#7E22CE"/><text x="56" y="229" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">2</text><text x="100" y="216" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#111827">画文件结构</text>
+<text x="100" y="246" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15" fill="#4b5563">定新建与修改的文件与各自职责</text>
+  <line x1="56" y1="252" x2="56" y2="288" stroke="#9ca3af" stroke-width="2"/><polygon points="56,298 48,288 64,288" fill="#9ca3af"/>
+  <circle cx="56" cy="322" r="24" fill="#7E22CE"/><text x="56" y="329" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">3</text><text x="100" y="316" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#111827">写计划头</text>
+<text x="100" y="346" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15" fill="#4b5563">目标、架构、技术栈、规格路径、全局约束</text>
+  <line x1="56" y1="352" x2="56" y2="388" stroke="#9ca3af" stroke-width="2"/><polygon points="56,398 48,388 64,388" fill="#9ca3af"/>
+  <circle cx="56" cy="422" r="24" fill="#7E22CE"/><text x="56" y="429" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">4</text><text x="100" y="416" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#111827">拆任务</text>
+<text x="100" y="446" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15" fill="#4b5563">每任务定文件、接口与带检查点的步骤</text>
+  <line x1="56" y1="452" x2="56" y2="488" stroke="#9ca3af" stroke-width="2"/><polygon points="56,498 48,488 64,488" fill="#9ca3af"/>
+  <circle cx="56" cy="522" r="24" fill="#7E22CE"/><text x="56" y="529" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">5</text><text x="100" y="516" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#111827">自查五项</text>
+<text x="100" y="546" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15" fill="#4b5563">规格覆盖、步骤粒度、类型一致、Review Focus、篇幅</text>
+  <line x1="56" y1="552" x2="56" y2="588" stroke="#9ca3af" stroke-width="2"/><polygon points="56,598 48,588 64,588" fill="#9ca3af"/>
+  <circle cx="56" cy="622" r="24" fill="#7E22CE"/><text x="56" y="629" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">6</text><text x="100" y="616" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#111827">交接执行</text>
+<text x="100" y="646" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15" fill="#4b5563">请用户审阅并选子代理驱动或本会话执行</text>
+</svg>

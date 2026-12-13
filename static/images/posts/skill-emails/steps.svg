@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="710" viewBox="0 0 920 710">
+  <rect width="920" height="710" fill="#ffffff"/>
+  <rect width="920" height="64" fill="#92400E"/>
+  <text x="36" y="41" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="24" font-weight="700" fill="#ffffff">使用流程 · Emails 邮件序列设计技能</text>
+  <circle cx="56" cy="122" r="24" fill="#92400E"/><text x="56" y="129" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">1</text><text x="100" y="116" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#111827">先读产品背景</text>
+<text x="100" y="146" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15" fill="#4b5563">有 product-marketing.md 先读，看 Learnings 避开已测过的</text>
+<text x="100" y="168" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15" fill="#4b5563">角度</text>
+  <line x1="56" y1="152" x2="56" y2="188" stroke="#9ca3af" stroke-width="2"/><polygon points="56,198 48,188 64,188" fill="#9ca3af"/>
+  <circle cx="56" cy="222" r="24" fill="#92400E"/><text x="56" y="229" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">2</text><text x="100" y="216" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#111827">定序列类型</text>
+<text x="100" y="246" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15" fill="#4b5563">欢迎、培育、唤醒、入职等，定触发与目标</text>
+  <line x1="56" y1="252" x2="56" y2="288" stroke="#9ca3af" stroke-width="2"/><polygon points="56,298 48,288 64,288" fill="#9ca3af"/>
+  <circle cx="56" cy="322" r="24" fill="#92400E"/><text x="56" y="329" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">3</text><text x="100" y="316" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#111827">按原则设计</text>
+<text x="100" y="346" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15" fill="#4b5563">一封一事、先给价值、相关胜于量、路径清晰</text>
+  <line x1="56" y1="352" x2="56" y2="388" stroke="#9ca3af" stroke-width="2"/><polygon points="56,398 48,388 64,388" fill="#9ca3af"/>
+  <circle cx="56" cy="422" r="24" fill="#92400E"/><text x="56" y="429" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">4</text><text x="100" y="416" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#111827">排长度与节奏</text>
+<text x="100" y="446" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15" fill="#4b5563">欢迎 3–7 封，培育 5–10 封，间隔 1–4 天</text>
+  <line x1="56" y1="452" x2="56" y2="488" stroke="#9ca3af" stroke-width="2"/><polygon points="56,498 48,488 64,488" fill="#9ca3af"/>
+  <circle cx="56" cy="522" r="24" fill="#92400E"/><text x="56" y="529" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">5</text><text x="100" y="516" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#111827">写单封文案</text>
+<text x="100" y="546" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15" fill="#4b5563">钩子、背景、价值、CTA、收尾，禁 AI 味写法</text>
+  <line x1="56" y1="552" x2="56" y2="588" stroke="#9ca3af" stroke-width="2"/><polygon points="56,598 48,588 64,588" fill="#9ca3af"/>
+  <circle cx="56" cy="622" r="24" fill="#92400E"/><text x="56" y="629" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">6</text><text x="100" y="616" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#111827">定度量计划</text>
+<text x="100" y="646" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15" fill="#4b5563">每封的指标与基准，修旧序列只改错处</text>
+</svg>
