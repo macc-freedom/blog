@@ -5,6 +5,10 @@ draft: false
 tags: ["iPhone", "侧载", "SideStore", "iLoader X", "IPA"]
 categories: ["iPhone 玩机"]
 summary: "不用越狱给 iPhone 装第三方 IPA 的完整教程：Mac + iloader + SideStore 经典路线，和免电脑的 iLoader X + siboot X 新路线，含免费 Apple ID 的 3 个名额与 7 天证书限制、LiveContainer 破局、续签与常见报错。"
+cover:
+  image: "images/posts/iphone-ipa-sideload-guide/cover.svg"
+  alt: "iPhone IPA 侧载完整教程：SideStore 与 iLoader X 两条路线 封面图"
+  caption: "标题图"
 ---
 
 不用越狱，也能给 iPhone 装 App Store 之外的 IPA。原理都一样：用你自己的 Apple ID 给 IPA 做“个人签名”再装到手机上。本文把两条亲测走通过的路线写全——有 Mac 走路线一，没电脑、iOS 27 以上走路线二。
@@ -97,6 +101,10 @@ wget -qO- https://raw.githubusercontent.com/iamgasgass/sibootX/main/ish/install.
 
 也可以把 siboot X 本身做成桌面快捷方式（执行 `sibootx` 命令 → 添加到主屏幕），以后点一下就能打开。
 
+### 两条路线步骤图
+
+![iPhone IPA 侧载完整教程：SideStore 与 iLoader X 两条路线 步骤图](/blog/images/posts/iphone-ipa-sideload-guide/steps.svg)
+
 ## 名额满了怎么办
 
 免费 Apple ID 同时只能有 3 个自签 App，SideStore 自己占 1 个，装两个就满了。按推荐顺序处理：
@@ -114,6 +122,10 @@ wget -qO- https://raw.githubusercontent.com/iamgasgass/sibootX/main/ish/install.
 - **装完 App 打不开、提示未受信任**：设置 → 通用 → VPN 与设备管理里信任开发者证书；再确认开发者模式已开启。
 - **续签失败**：先确认 LocalDevVPN（路线一）或 Loopback（路线二）已连上，续签要走这条本地隧道才能连到苹果的签名服务。
 - **想装的 App 在 iPhone 上打不开但想在 Apple TV 上用**：那是另一条路。Apple TV 侧载要用 Mac + atvloadly（配对 Apple TV → Apple ID 签名 → 无线安装 IPA，还能自动续签），iPhone 这套工具装不了 tvOS 应用。
+
+## 全流程总结
+
+![iPhone IPA 侧载完整教程：SideStore 与 iLoader X 两条路线 全流程总结图](/blog/images/posts/iphone-ipa-sideload-guide/summary.svg)
 
 ## 出处
 

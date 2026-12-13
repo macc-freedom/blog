@@ -5,6 +5,10 @@ draft: false
 tags: ["VLESS", "nginx", "中转", "抗限速"]
 categories: ["家庭网络"]
 summary: "家宽 TCP/UDP 常被限速时，用一台国内云服务器中转到国外节点：思路、nginx 配置、三个必须修正的坑，以及更干净的 stream 按 SNI 直通方案。暂存方案，未实际采用。"
+cover:
+  image: "images/posts/domestic-relay-anti-throttling/cover.svg"
+  alt: "国内云服务器中转抗限速方案（VLESS+WS+TLS） 封面图"
+  caption: "标题图"
 ---
 
 > 状态：暂存方案，未实际采用。记录下来备查，启用前按文中的修正点走一遍。
@@ -57,6 +61,10 @@ map $http_upgrade $connection_upgrade {
 
 另外 `proxy_ssl_name` 写 B 的域名是对的；`proxy_ssl_verify` 默认是 off，自签证书也能通，但 A 到 B 之间等于没验证，最好 B 用 Let's Encrypt 证书并把验证打开。
 
+### 中转搭建步骤图
+
+![国内云服务器中转抗限速方案（VLESS+WS+TLS） 中转搭建步骤图](/blog/images/posts/domestic-relay-anti-throttling/steps.svg)
+
 ## 更优方案：stream 按 SNI 直通
 
 七层反代有个本质问题：nginx 在 A 上终结 TLS，VLESS 本身又不加密，A 就能看到全部流量的目标地址明文；而且双重 TLS 还多一层延迟。更干净的做法是 A 的 443 用 stream 模块按 SNI 分流，不终结代理那路的 TLS：
@@ -87,3 +95,7 @@ stream {
 ## 客户端改法
 
 v2rayN 里地址改成 A 的域名，端口 443，TLS 开，SNI 填 A 的网站域名，传输选 ws、路径填改后的那个，其余 UUID 这些不变。
+
+## 全流程总结
+
+![国内云服务器中转抗限速方案（VLESS+WS+TLS） 全流程总结图](/blog/images/posts/domestic-relay-anti-throttling/summary.svg)
