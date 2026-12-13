@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="320" viewBox="0 0 920 320">
+  <rect width="920" height="320" fill="#ffffff"/>
+  <rect width="920" height="64" fill="#BE185D"/>
+  <text x="36" y="41" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="24" font-weight="700" fill="#ffffff">全流程一览 · Blender 天气特效技能</text>
+  <rect x="36" y="104" width="185" height="128" rx="12" fill="#f3f4f6" stroke="#BE185D" stroke-width="2"/><circle cx="128" cy="132" r="14" fill="#BE185D"/><text x="128" y="137" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">1</text><text x="128" y="170" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">氛围</text>
+<text x="128" y="198" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="13" fill="#4b5563" text-anchor="middle">天空与雾先行</text>
+  <polygon points="225,160 249,168 225,176" fill="#BE185D"/>
+  <rect x="257" y="104" width="185" height="128" rx="12" fill="#f3f4f6" stroke="#BE185D" stroke-width="2"/><circle cx="349" cy="132" r="14" fill="#BE185D"/><text x="349" y="137" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">2</text><text x="349" y="170" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">降水</text>
+<text x="349" y="198" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="13" fill="#4b5563" text-anchor="middle">循环雨雪尘灰</text>
+  <polygon points="446,160 470,168 446,176" fill="#BE185D"/>
+  <rect x="478" y="104" width="185" height="128" rx="12" fill="#f3f4f6" stroke="#BE185D" stroke-width="2"/><circle cx="570" cy="132" r="14" fill="#BE185D"/><text x="570" y="137" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">3</text><text x="570" y="170" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">地面</text>
+<text x="570" y="198" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="13" fill="#4b5563" text-anchor="middle">潮湿水洼积雪</text>
+  <polygon points="667,160 691,168 667,176" fill="#BE185D"/>
+  <rect x="699" y="104" width="185" height="128" rx="12" fill="#f3f4f6" stroke="#BE185D" stroke-width="2"/><circle cx="791" cy="132" r="14" fill="#BE185D"/><text x="791" y="137" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">4</text><text x="791" y="170" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">闪电</text>
+<text x="791" y="198" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="13" fill="#4b5563" text-anchor="middle">多段回击闪光</text>
+  <rect x="36" y="258" width="848" height="44" rx="10" fill="#BE185D"/>
+  <text x="460" y="286" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="18" fill="#ffffff" text-anchor="middle">产出：可信、可循环的天气特效</text>
+</svg>
