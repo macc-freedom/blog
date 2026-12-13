@@ -5,6 +5,10 @@ draft: false
 tags: ["技能收录", "json-canvas"]
 categories: ["技能收录"]
 summary: "按 JSON Canvas 1.0 规范创建与编辑 .canvas 文件：节点、连线、分组，思维导图与流程图都能做。"
+cover:
+  image: "images/posts/skill-json-canvas/cover.svg"
+  alt: "JSON Canvas 技能 封面图"
+  caption: "标题图"
 ---
 
 ## 技能总结
@@ -32,11 +36,19 @@ JSON Canvas 是一套创建与编辑 JSON Canvas 文件（`.canvas`）的技能�
 5. 注意两个坑：文本里的换行要用 `\n`（不要写成字面 `\\n`，否则 Obsidian 会原样显示反斜杠加 n）；文本与文件名里的双引号要转义为 `\"`，最好用 JSON 序列化器生成而不是手工拼字符串。
 6. 直接写 `.canvas` 文件，不要用 `obsidian create content=` 创建，它会把每个 `\n` 变成真实换行从而破坏 JSON。
 
+### 使用流程图
+
+![JSON Canvas 技能 使用流程图](/blog/images/posts/skill-json-canvas/steps.svg)
+
 ## 技能成果展示
 
 技能文件给出了各类节点与连线的完整 JSON 示例（文本节点、文件节点、链接节点、分组节点、带标签的箭头连线），以及一张九条检查项的校验清单；更完整的示例（思维导图、项目看板、研究画布、流程图）见 `references/EXAMPLES.md`。本文未做实际渲染验证。
 
 本文内容依据技能文件整理，未做实际运行验证。
+
+## 全流程总结
+
+![JSON Canvas 技能 全流程总结图](/blog/images/posts/skill-json-canvas/summary.svg)
 
 ## 开源地址
 

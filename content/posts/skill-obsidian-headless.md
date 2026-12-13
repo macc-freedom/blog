@@ -5,6 +5,10 @@ draft: false
 tags: ["技能收录", "obsidian-headless"]
 categories: ["技能收录"]
 summary: "不用开桌面 App，在命令行里跑 Obsidian Sync 与 Publish：服务器、CI、沙箱都能用。"
+cover:
+  image: "images/posts/skill-obsidian-headless/cover.svg"
+  alt: "Obsidian Headless 技能 封面图"
+  caption: "标题图"
 ---
 
 ## 技能总结
@@ -34,8 +38,16 @@ Obsidian Headless 是官方 Obsidian 技能之一，用命令行工具 `ob` 运�
 5. 发布注意两点：先跑 `--dry-run` 并把变更展示给用户看；`--all` 会发布全部文件，只在用户明确要求时用。
 6. `--continuous` 会一直运行到被停止，应放到后台或作为服务启动。
 
+### 使用流程图
+
+![Obsidian Headless 技能 使用流程图](/blog/images/posts/skill-obsidian-headless/steps.svg)
+
 ## 技能成果展示
 
 如实说明：这个技能是静态的操作说明，云端环境无法实际运行本地 Obsidian，也没有登录过真实账户，因此没有可展示的同步或发布实测结果。上面列出的命令、参数与注意事项全部来自技能文件原文，未做改动与发挥。
 
 本文内容依据技能文件整理，未做实际运行验证。
+
+## 全流程总结
+
+![Obsidian Headless 技能 全流程总结图](/blog/images/posts/skill-obsidian-headless/summary.svg)

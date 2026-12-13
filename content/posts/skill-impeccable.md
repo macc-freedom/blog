@@ -5,6 +5,10 @@ draft: false
 tags: ["技能收录", "impeccable"]
 categories: ["技能收录"]
 summary: "像获奖设计总监一样做前端：设计、改版、评审、打磨一套流程，产出可交付的生产级代码。"
+cover:
+  image: "images/posts/skill-impeccable/cover.svg"
+  alt: "Impeccable 前端设计技能 封面图"
+  caption: "标题图"
 ---
 
 ## 技能总结
@@ -31,6 +35,10 @@ Impeccable（v4.13.8，Apache 2.0）是一套前端设计技能，覆盖网站�
 4. 没有传参数时，技能会先展示路由菜单（不自动执行）；缺少 PRODUCT.md 时，新界面会先走 `init` 再进入 `new-work`，小幅打磨则直接在现有代码上做。
 5. 可用 `impeccable pin <pin|unpin> <命令>` 把常用命令钉成独立快捷方式。
 
+### 使用流程图
+
+![Impeccable 前端设计技能 使用流程图](/blog/images/posts/skill-impeccable/steps.svg)
+
 ## 技能成果展示
 
 技能文件本身没有给出可量化的实测数据或截图，因此这里只写它明确规定的验收方式，不编造数字：
@@ -40,6 +48,10 @@ Impeccable（v4.13.8，Apache 2.0）是一套前端设计技能，覆盖网站�
 - **打磨与改版分开验收**：打磨要保留原有身份、行为、文案和范围外的一切；改版要保留产品事实、内容、功能和原生体验，只替换视觉世界。
 
 本文内容依据技能文件整理，未做实际运行验证。
+
+## 全流程总结
+
+![Impeccable 前端设计技能 全流程总结图](/blog/images/posts/skill-impeccable/summary.svg)
 
 ## 开源地址
 

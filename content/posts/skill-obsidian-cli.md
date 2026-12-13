@@ -5,6 +5,10 @@ draft: false
 tags: ["技能收录", "obsidian-cli"]
 categories: ["技能收录"]
 summary: "在终端里直接操作正在运行的 Obsidian：读写搜索笔记、管理任务属性，还能调试插件与主题。"
+cover:
+  image: "images/posts/skill-obsidian-cli/cover.svg"
+  alt: "Obsidian CLI 技能 封面图"
+  caption: "标题图"
 ---
 
 ## 技能总结
@@ -36,8 +40,16 @@ Obsidian CLI 是官方 Obsidian 技能之一，用 `obsidian` 命令行与正在
 7. CLI 即使命令失败也会返回状态码 0，判断成败要看输出文字，不要只看退出码。
 8. 插件开发循环：先 `obsidian dev:debug on` 打开控制台捕获，改完代码后 `plugin:reload` → `dev:errors` 查错 → `dev:screenshot` / `dev:dom` 看效果 → `dev:console level=error` 查控制台。
 
+### 使用流程图
+
+![Obsidian CLI 技能 使用流程图](/blog/images/posts/skill-obsidian-cli/steps.svg)
+
 ## 技能成果展示
 
 如实说明：这个技能是静态的操作说明，云端环境没有正在运行的 Obsidian 桌面 App，因此没有可展示的实测运行结果。上面列出的命令、参数规则与开发循环全部来自技能文件原文。
 
 本文内容依据技能文件整理，未做实际运行验证。
+
+## 全流程总结
+
+![Obsidian CLI 技能 全流程总结图](/blog/images/posts/skill-obsidian-cli/summary.svg)

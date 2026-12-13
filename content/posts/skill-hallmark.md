@@ -5,6 +5,10 @@ draft: false
 tags: ["技能收录", "hallmark"]
 categories: ["技能收录"]
 summary: "让 AI 生成的网页看起来像设计过的：16 条不可豁免的底线、主题抽牌、sloplint 验收。"
+cover:
+  image: "images/posts/skill-hallmark/cover.svg"
+  alt: "Hallmark 网页设计技能 封面图"
+  caption: "标题图"
 ---
 
 ## 技能总结
@@ -32,6 +36,10 @@ Hallmark（v2.0.0，由 Together AI 驱动）是一套网页设计技能，目�
 5. 搭建：先写导航和首屏，跑 `sloplint --render --stage hero` 过关后再写下面的章节；CSS 第一行写印章；记录构建日志。
 6. Sweep：`sloplint` 修到干净、确认每个 WARN、做完工评审、更新 Picks 块的验收结果。
 
+### 使用流程图
+
+![Hallmark 网页设计技能 使用流程图](/blog/images/posts/skill-hallmark/steps.svg)
+
 ## 技能成果展示
 
 技能文件没有给出可量化的实测数据或截图，因此只写它明确规定的验收标准，不编造数字：
@@ -41,6 +49,10 @@ Hallmark（v2.0.0，由 Together AI 驱动）是一套网页设计技能，目�
 - **验收标准**：`sloplint` 的每个 FAIL 都要修掉，每个 REFLEX 要修掉或记录豁免；完工评审只给一个词（recapture、rebuild、fix、ship），按它的结论行动；伪造的通过本身就是问题。
 
 本文内容依据技能文件整理，未做实际运行验证。
+
+## 全流程总结
+
+![Hallmark 网页设计技能 全流程总结图](/blog/images/posts/skill-hallmark/summary.svg)
 
 ## 开源地址
 

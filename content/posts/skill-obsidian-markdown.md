@@ -5,6 +5,10 @@ draft: false
 tags: ["技能收录", "obsidian-markdown"]
 categories: ["技能收录"]
 summary: "写出能在 Obsidian 里正确渲染的笔记：wikilink、嵌入、callout、属性、标签、高亮、数学公式与图表。"
+cover:
+  image: "images/posts/skill-obsidian-markdown/cover.svg"
+  alt: "Obsidian Markdown 技能 封面图"
+  caption: "标题图"
 ---
 
 ## 技能总结
@@ -37,8 +41,16 @@ Obsidian Markdown 是官方 Obsidian 技能之一，专门负责创建和编辑 
 5. 最后在 Obsidian 阅读视图里确认渲染正确。
 6. 细节上注意：表格里的 wikilink 别名竖线要写成 `[[笔记\|别名]]`，否则会被当成表格分隔符；表格前要留空行；块 ID 对段落直接追加 `^id`，对列表和引用要另起一行写。
 
+### 使用流程图
+
+![Obsidian Markdown 技能 使用流程图](/blog/images/posts/skill-obsidian-markdown/steps.svg)
+
 ## 技能成果展示
 
 技能文件给了一个完整示例笔记（Project Alpha），同时用到 frontmatter、wikilink、callout、高亮、任务列表、数学公式、图片嵌入与跨笔记引用，可直接作为“合格笔记”的样子对照。技能文件还引用了 Obsidian 官方文档（Obsidian Flavored Markdown、内部链接、嵌入、Callout、属性）作为依据。
 
 本文内容依据技能文件整理，未做实际运行验证。
+
+## 全流程总结
+
+![Obsidian Markdown 技能 全流程总结图](/blog/images/posts/skill-obsidian-markdown/summary.svg)

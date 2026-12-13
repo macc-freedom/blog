@@ -5,6 +5,10 @@ draft: false
 tags: ["技能收录", "obsidian-bases"]
 categories: ["技能收录"]
 summary: "把 Obsidian 笔记变成数据库：.base 文件配筛选、公式与五种视图，表格卡片看板随手可得。"
+cover:
+  image: "images/posts/skill-obsidian-bases/cover.svg"
+  alt: "Obsidian Bases 技能 封面图"
+  caption: "标题图"
 ---
 
 ## 技能总结
@@ -37,8 +41,16 @@ Obsidian Bases 是官方 Obsidian 技能之一，用于创建和编辑 Obsidian 
 6. 在 Obsidian 里打开确认渲染正常；如果根本打不开成 Base，先检查设置 → 核心插件里 Bases 是否已开启。
 7. 写作细节：公式里含双引号时整个公式用单引号包起来；可能为空的属性用 `if()` 保护；排序方向只能写大写 `ASC` / `DESC`，写成字符串会被静默忽略。
 
+### 使用流程图
+
+![Obsidian Bases 技能 使用流程图](/blog/images/posts/skill-obsidian-bases/steps.svg)
+
 ## 技能成果展示
 
 技能文件给了三个完整可直接用的示例：任务跟踪 Base（按标签筛任务，算剩余天数、是否逾期、优先级标签，分“进行中 / 已完成”两个视图）、阅读清单 Base（按 book / article 标签筛，算阅读时长与状态图标，分卡片与表格两个视图）、日报索引 Base（按文件夹与日期格式筛，算大约字数与星期几，取最近 30 条）。
 
 本文内容依据技能文件整理，未做实际运行验证。
+
+## 全流程总结
+
+![Obsidian Bases 技能 全流程总结图](/blog/images/posts/skill-obsidian-bases/summary.svg)

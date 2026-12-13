@@ -5,6 +5,10 @@ draft: false
 tags: ["技能收录", "knap"]
 categories: ["技能收录"]
 summary: "用 Knap CLI 把模板加 JSON 或 CSV 数据渲染成 Markdown 笔记，支持批量生成。"
+cover:
+  image: "images/posts/skill-knap/cover.svg"
+  alt: "Knap 模板渲染技能 封面图"
+  caption: "标题图"
 ---
 
 ## 技能总结
@@ -32,6 +36,10 @@ Knap 是一套用 Knap CLI 从模板与结构化数据渲染 Markdown 的技能�
 5. 批量生成时文件名模板必须产出单个带扩展名的文件名（不能含目录），数据里的名字用 `safe_name` 处理；不给 `--filename` 时按源 JSON 文件名或按行号（`1.md`、`2.md`……）命名。
 6. 渲染出错时退出码为 1，诊断信息在 stderr；警告可以伴随成功输出一起出现。
 
+### 使用流程图
+
+![Knap 模板渲染技能 使用流程图](/blog/images/posts/skill-knap/steps.svg)
+
 ## 技能成果展示
 
 技能文件给出的关键示例是与 Defuddle 的联动管道：
@@ -44,3 +52,7 @@ defuddle parse https://example.com/article --md --json \
 以及批量生成的用法（CSV 数据、输出目录、文件名模板、`--dry-run`）。技能文件没有给出渲染前后的对照文本或实测结果，因此这里不编造输出示例。
 
 本文内容依据技能文件整理，未做实际运行验证。
+
+## 全流程总结
+
+![Knap 模板渲染技能 全流程总结图](/blog/images/posts/skill-knap/summary.svg)

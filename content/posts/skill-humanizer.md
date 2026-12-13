@@ -5,6 +5,10 @@ draft: false
 tags: ["技能收录", "humanizer"]
 categories: ["技能收录"]
 summary: "把 AI 味的文字改得像作者本人写的：26 类写作痕迹逐条识别，只改表达不改原意。"
+cover:
+  image: "images/posts/skill-humanizer/cover.svg"
+  alt: "Humanizer 去 AI 味改写技能 封面图"
+  caption: "标题图"
 ---
 
 ## 技能总结
@@ -36,6 +40,10 @@ Humanizer（v4.0.0，MIT 协议）是一套“去 AI 味”改写技能：把听
 5. **无样本时**：按文体匹配——博客、散文、私人写作保留作者的观点、不确定、复杂情绪、幽默与旁白；参考、技术、法律、事实类文本保持中性简明。
 6. 改写后要核对：破折号规则要求最终改写里不得出现 em dash（—）或 en dash（–），除非作者样本里就这么用；第 1 条对比、第 2 条收尾、第 6 条三元并列、第 8 条破折号、第 19 条粗体标签是最容易残留的，要重点复查。
 
+### 使用流程图
+
+![Humanizer 去 AI 味改写技能 使用流程图](/blog/images/posts/skill-humanizer/steps.svg)
+
 ## 技能成果展示
 
 技能文件为每类模式都给了改写前后的对照示例，例如：
@@ -50,3 +58,7 @@ Humanizer（v4.0.0，MIT 协议）是一套“去 AI 味”改写技能：把听
 模式来源写在技能文件末尾：维基百科 WikiProject AI Cleanup 维护的“Signs of AI writing”，以及一篇 2026 年覆盖 30 个大模型的 AI 生成英文文本语言特征系统分析论文（arXiv:2606.04177）。
 
 本文内容依据技能文件整理，未做实际运行验证。
+
+## 全流程总结
+
+![Humanizer 去 AI 味改写技能 全流程总结图](/blog/images/posts/skill-humanizer/summary.svg)

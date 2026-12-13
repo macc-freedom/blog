@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="320" viewBox="0 0 920 320">
+  <rect width="920" height="320" fill="#ffffff"/>
+  <rect width="920" height="64" fill="#D97706"/>
+  <text x="36" y="41" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="24" font-weight="700" fill="#ffffff">全流程一览 · Humanizer 去 AI 味改写技能</text>
+  <rect x="36" y="104" width="185" height="128" rx="12" fill="#f3f4f6" stroke="#D97706" stroke-width="2"/><circle cx="128" cy="132" r="14" fill="#D97706"/><text x="128" y="137" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">1</text><text x="128" y="170" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">AI 味原文</text>
+<text x="128" y="198" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="13" fill="#4b5563" text-anchor="middle">模型默认选择写出的文字</text>
+  <polygon points="225,160 249,168 225,176" fill="#D97706"/>
+  <rect x="257" y="104" width="185" height="128" rx="12" fill="#f3f4f6" stroke="#D97706" stroke-width="2"/><circle cx="349" cy="132" r="14" fill="#D97706"/><text x="349" y="137" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">2</text><text x="349" y="170" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">识别痕迹</text>
+<text x="349" y="198" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="13" fill="#4b5563" text-anchor="middle">26 类模式，分 A–F</text>
+<text x="349" y="218" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="13" fill="#4b5563" text-anchor="middle"> 六组</text>
+  <polygon points="446,160 470,168 446,176" fill="#D97706"/>
+  <rect x="478" y="104" width="185" height="128" rx="12" fill="#f3f4f6" stroke="#D97706" stroke-width="2"/><circle cx="570" cy="132" r="14" fill="#D97706"/><text x="570" y="137" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">3</text><text x="570" y="170" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">三步改写</text>
+<text x="570" y="198" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="13" fill="#4b5563" text-anchor="middle">通读标痕迹 → 起草改写</text>
+<text x="570" y="218" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="13" fill="#4b5563" text-anchor="middle"> → 核对</text>
+  <polygon points="667,160 691,168 667,176" fill="#D97706"/>
+  <rect x="699" y="104" width="185" height="128" rx="12" fill="#f3f4f6" stroke="#D97706" stroke-width="2"/><circle cx="791" cy="132" r="14" fill="#D97706"/><text x="791" y="137" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">4</text><text x="791" y="170" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">核对收尾</text>
+<text x="791" y="198" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="13" fill="#4b5563" text-anchor="middle">事实不丢，大声读一遍</text>
+  <rect x="36" y="258" width="848" height="44" rx="10" fill="#D97706"/>
+  <text x="460" y="286" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="18" fill="#ffffff" text-anchor="middle">产出：像作者本人写的文字，而不是另一种套路</text>
+</svg>
