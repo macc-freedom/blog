@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4D7C0F"/>
+      <stop offset="1" stop-color="#1A2E05"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1060" cy="80" r="190" fill="#ffffff" opacity="0.08"/>
+  <circle cx="990" cy="580" r="130" fill="#ffffff" opacity="0.07"/>
+  <circle cx="110" cy="560" r="80" fill="#ffffff" opacity="0.06"/>
+  <circle cx="1150" cy="330" r="60" fill="#ffffff" opacity="0.05"/>
+  <text x="70" y="92" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="22" fill="#ffffff" opacity="0.85">Run 的技术笔记 · 技能收录</text>
+  <rect x="70" y="122" width="64" height="6" fill="#ffffff" opacity="0.9"/>
+  <text x="70" y="308" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="58" font-weight="700" fill="#ffffff">Reanimate 动画复刻技能</text>
+  <text x="70" y="378" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="26" fill="#ffffff" opacity="0.85" letter-spacing="3">REANIMATE</text>
+  <text x="70" y="566" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" fill="#ffffff" opacity="0.6">macc-freedom.github.io/blog</text>
+</svg>
+

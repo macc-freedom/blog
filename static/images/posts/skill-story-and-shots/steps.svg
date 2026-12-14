@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="610" viewBox="0 0 920 610">
+  <rect width="920" height="610" fill="#ffffff"/>
+  <rect width="920" height="64" fill="#6B21A8"/>
+  <text x="36" y="41" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="24" font-weight="700" fill="#ffffff">使用流程 · Story and Shots 故事与分镜技能</text>
+  <circle cx="56" cy="122" r="24" fill="#6B21A8"/><text x="56" y="129" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">1</text><text x="100" y="116" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#111827">拆节拍</text>
+<text x="100" y="146" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15" fill="#4b5563">故事拆成节拍，每节拍一句话一个变化</text>
+  <line x1="56" y1="152" x2="56" y2="188" stroke="#9ca3af" stroke-width="2"/><polygon points="56,198 48,188 64,188" fill="#9ca3af"/>
+  <circle cx="56" cy="222" r="24" fill="#6B21A8"/><text x="56" y="229" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">2</text><text x="100" y="216" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#111827">列分镜</text>
+<text x="100" y="246" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15" fill="#4b5563">每节拍一到三镜，每镜一份分镜简报</text>
+  <line x1="56" y1="252" x2="56" y2="288" stroke="#9ca3af" stroke-width="2"/><polygon points="56,298 48,288 64,288" fill="#9ca3af"/>
+  <circle cx="56" cy="322" r="24" fill="#6B21A8"/><text x="56" y="329" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">3</text><text x="100" y="316" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#111827">画故事板</text>
+<text x="100" y="346" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15" fill="#4b5563">复杂项目先画，抓方向与节奏问题</text>
+  <line x1="56" y1="352" x2="56" y2="388" stroke="#9ca3af" stroke-width="2"/><polygon points="56,398 48,388 64,388" fill="#9ca3af"/>
+  <circle cx="56" cy="422" r="24" fill="#6B21A8"/><text x="56" y="429" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">4</text><text x="100" y="416" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#111827">过评审关</text>
+<text x="100" y="446" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15" fill="#4b5563">风格验证资产锁定，每关最多两轮修订</text>
+  <line x1="56" y1="452" x2="56" y2="488" stroke="#9ca3af" stroke-width="2"/><polygon points="56,498 48,488 64,488" fill="#9ca3af"/>
+  <circle cx="56" cy="522" r="24" fill="#6B21A8"/><text x="56" y="529" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">5</text><text x="100" y="516" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" font-weight="700" fill="#111827">简单活走快捷通道</text>
+<text x="100" y="546" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15" fill="#4b5563">单镜头任务跳过仪式</text>
+</svg>
