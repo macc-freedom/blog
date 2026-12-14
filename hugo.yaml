@@ -12,7 +12,7 @@ languages:
     weight: 1
 theme: PaperMod
 pagination:
-  pagerSize: 10
+  pagerSize: 50
 summaryLength: 100
 enableRobotsTXT: true
 
